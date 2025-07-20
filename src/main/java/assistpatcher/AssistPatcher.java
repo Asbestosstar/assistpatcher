@@ -121,10 +121,10 @@ public class AssistPatcher {
     }
 
     /**
-     * Checks if a file has a .jar extension.
+     * Checks if a file is not a .class extension.
      */
     private static boolean isJarFile(File file) {
-        return file.getName().toLowerCase().endsWith(".jar");
+        return !file.getName().toLowerCase().endsWith(".class");
     }
 
     // --- Patch Generation Methods ---
